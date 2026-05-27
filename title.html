@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Parking Management System</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: Arial;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100vh;
+            background:rgb(115, 109, 109);
+        }
+
+        .overlay {
+            background: rgba(0,0,0,0.7);
+            height: 100%;
+            width: 100%;
+        }
+
+        /* Home Section */
+        .home {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: white;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 45px;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            background: #00c6ff;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        .btn:hover {
+            background: #0072ff;
+        }
+
+        /* Register Section */
+        .register {
+            display: none;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .form-box {
+            background: rgba(0,0,0,0.8);
+            padding: 30px;
+            border-radius: 10px;
+            color: white;
+            width: 300px;
+        }
+
+        .form-box h2 {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .form-box input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 5px;
+        }
+
+        .form-box button {
+            width: 100%;
+            padding: 10px;
+            background: #00c6ff;
+            border: none;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .form-box button:hover {
+            background: #0072ff;
+        }
+
+        .back {
+            text-align: center;
+            margin-top: 10px;
+            cursor: pointer;
+            color: #00c6ff;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+    <!-- HOME PAGE -->
+    <div class="home" id="home">
+        <h1>Smart Parking Management System</h1>
+        <p>Efficient • Smart • Automated Parking</p>
+        <br>
+        <form action="Register.html">
+        <button class="btn" onclick="showRegister()">Register</button>
+        </form>
+    </div>
+
+    <button onclick="goToRegister()">Go to Registration</button>
+
+<script>
+function goToRegister() {
+    window.location.href = "register.html";
+}
+</script>
+<script>
+    function showRegister() {
+        document.getElementById("home").style.display = "none";
+        document.getElementById("register").style.display = "flex";
+    }
+
+    function goHome() {
+        document.getElementById("home").style.display = "flex";
+        document.getElementById("register").style.display = "none";
+    }
+</script>
+
+</body>
+</html>
